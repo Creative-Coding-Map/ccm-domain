@@ -32,6 +32,7 @@ jobs:
         with:
           fetch-depth: 0
           repository: Creative-Coding-Map/ccm-workflows
+          token: ${{ secrets.GH_PAT }}
           path: ./ccm-workflows
           ref: main
 
