@@ -36,9 +36,9 @@ jobs:
           path: ./ccm-workflows
           ref: main
 
-      - uses: actions/setup-java@v4
-        with:
-          distribution: temurin
-          java-version: 17
-          cache: gradle
+#      - uses: actions/setup-java@v4
+#        with:
+#          distribution: temurin
+#          java-version: 17
+#          cache: gradle
 
