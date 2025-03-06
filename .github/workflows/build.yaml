@@ -50,6 +50,10 @@ jobs:
           distribution: temurin
           java-version: 21
 
+      - name: list files
+        working-directory: ./
+        run: ls -als
+
       - name: Build ccm-tools
         working-directory: ./ccm-tools
         run: ./gradlew build
