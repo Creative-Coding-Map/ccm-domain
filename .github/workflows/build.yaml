@@ -36,9 +36,20 @@ jobs:
           path: ./ccm-workflows
           ref: main
 
-#      - uses: actions/setup-java@v4
-#        with:
-#          distribution: temurin
-#          java-version: 17
-#          cache: gradle
+      - name: Checkout ccm-tools repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          repository: Creative-Coding-Map/ccm-tools
+          token: ${{ secrets.GH_PAT }}
+          path: ./ccm-tools
+          ref: main
 
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 17
+
+      - name: Build ccm-tools
+        working-directory: ./ccm-tools
+        run: ./gradlew build
