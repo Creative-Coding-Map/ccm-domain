@@ -54,6 +54,15 @@ jobs:
         working-directory: ./
         run: ls -als
 
+      - name: list files in ccm-domain
+        working-directory: ./ccm-domain
+        run: ls -als
+
+
+      - name: list files in ccm-tools
+        working-directory: ./ccm-tools
+        run: ls -als
+
       - name: Build ccm-tools
         working-directory: ./ccm-tools
         run: ./gradlew build
