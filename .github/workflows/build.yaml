@@ -31,7 +31,7 @@ jobs:
         uses: actions/checkout@v4
         with:
           fetch-depth: 0
-          repository: Creative-Coding-Map/ccm-breakdown
+          repository: Creative-Coding-Map/ccm-breakdowns
           token: ${{ secrets.GH_PAT }}
           path: ./ccm-breakdowns
           ref: main
