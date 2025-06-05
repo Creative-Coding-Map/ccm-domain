@@ -27,13 +27,13 @@ jobs:
         with:
           path: ./ccm-domain
 
-      - name: Checkout ccm-workflows repository
+      - name: Checkout ccm-breakdowns repository
         uses: actions/checkout@v4
         with:
           fetch-depth: 0
-          repository: Creative-Coding-Map/ccm-workflows
+          repository: Creative-Coding-Map/ccm-breakdown
           token: ${{ secrets.GH_PAT }}
-          path: ./ccm-workflows
+          path: ./ccm-breakdowns
           ref: main
 
       - name: Checkout ccm-tools repository
